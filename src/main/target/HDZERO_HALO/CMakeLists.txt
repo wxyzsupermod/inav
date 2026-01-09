@@ -1,0 +1,1 @@
+target_stm32h743xi(HDZERO_HALO SKIP_RELEASES)
